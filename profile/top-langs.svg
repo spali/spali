@@ -125,11 +125,11 @@
       <g transform="translate(0, 0)">
     <g class="stagger" style="animation-delay: 450ms">
       <text data-testid="lang-name" x="2" y="15" class="lang-name">Shell</text>
-      <text x="215" y="34" class="lang-name">34.87%</text>
+      <text x="215" y="34" class="lang-name">34.35%</text>
       
     <svg width="205" x="0" y="25">
       <rect data-testid="progress-background" class="progress-background" rx="5" ry="5" x="0" y="0" width="205" height="8"></rect>
-      <svg data-testid="lang-progress" width="34.87284665394367%">
+      <svg data-testid="lang-progress" width="34.347988867250585%">
         <rect
             height="8"
             fill="#89e051"
@@ -144,11 +144,11 @@
   </g><g transform="translate(0, 40)">
     <g class="stagger" style="animation-delay: 600ms">
       <text data-testid="lang-name" x="2" y="15" class="lang-name">TypeScript</text>
-      <text x="215" y="34" class="lang-name">13.16%</text>
+      <text x="215" y="34" class="lang-name">12.96%</text>
       
     <svg width="205" x="0" y="25">
       <rect data-testid="progress-background" class="progress-background" rx="5" ry="5" x="0" y="0" width="205" height="8"></rect>
-      <svg data-testid="lang-progress" width="13.159260760544859%">
+      <svg data-testid="lang-progress" width="12.961205794002126%">
         <rect
             height="8"
             fill="#3178c6"
@@ -163,11 +163,11 @@
   </g><g transform="translate(0, 80)">
     <g class="stagger" style="animation-delay: 750ms">
       <text data-testid="lang-name" x="2" y="15" class="lang-name">JavaScript</text>
-      <text x="215" y="34" class="lang-name">10.13%</text>
+      <text x="215" y="34" class="lang-name">9.98%</text>
       
     <svg width="205" x="0" y="25">
       <rect data-testid="progress-background" class="progress-background" rx="5" ry="5" x="0" y="0" width="205" height="8"></rect>
-      <svg data-testid="lang-progress" width="10.13152663316795%">
+      <svg data-testid="lang-progress" width="9.979040927103423%">
         <rect
             height="8"
             fill="#f1e05a"
@@ -182,11 +182,11 @@
   </g><g transform="translate(0, 120)">
     <g class="stagger" style="animation-delay: 900ms">
       <text data-testid="lang-name" x="2" y="15" class="lang-name">Go</text>
-      <text x="215" y="34" class="lang-name">9.29%</text>
+      <text x="215" y="34" class="lang-name">9.15%</text>
       
     <svg width="205" x="0" y="25">
       <rect data-testid="progress-background" class="progress-background" rx="5" ry="5" x="0" y="0" width="205" height="8"></rect>
-      <svg data-testid="lang-progress" width="9.290630991066338%">
+      <svg data-testid="lang-progress" width="9.15080128151202%">
         <rect
             height="8"
             fill="#00ADD8"
@@ -201,11 +201,11 @@
   </g><g transform="translate(0, 160)">
     <g class="stagger" style="animation-delay: 1050ms">
       <text data-testid="lang-name" x="2" y="15" class="lang-name">C++</text>
-      <text x="215" y="34" class="lang-name">7.69%</text>
+      <text x="215" y="34" class="lang-name">9.08%</text>
       
     <svg width="205" x="0" y="25">
       <rect data-testid="progress-background" class="progress-background" rx="5" ry="5" x="0" y="0" width="205" height="8"></rect>
-      <svg data-testid="lang-progress" width="7.694263758833222%">
+      <svg data-testid="lang-progress" width="9.083521851336421%">
         <rect
             height="8"
             fill="#f34b7d"
@@ -220,11 +220,11 @@
   </g><g transform="translate(0, 200)">
     <g class="stagger" style="animation-delay: 1200ms">
       <text data-testid="lang-name" x="2" y="15" class="lang-name">PHP</text>
-      <text x="215" y="34" class="lang-name">6.66%</text>
+      <text x="215" y="34" class="lang-name">6.56%</text>
       
     <svg width="205" x="0" y="25">
       <rect data-testid="progress-background" class="progress-background" rx="5" ry="5" x="0" y="0" width="205" height="8"></rect>
-      <svg data-testid="lang-progress" width="6.656283771515402%">
+      <svg data-testid="lang-progress" width="6.556102607568937%">
         <rect
             height="8"
             fill="#4F5D95"
@@ -239,11 +239,11 @@
   </g><g transform="translate(0, 240)">
     <g class="stagger" style="animation-delay: 1350ms">
       <text data-testid="lang-name" x="2" y="15" class="lang-name">Python</text>
-      <text x="215" y="34" class="lang-name">6.18%</text>
+      <text x="215" y="34" class="lang-name">6.09%</text>
       
     <svg width="205" x="0" y="25">
       <rect data-testid="progress-background" class="progress-background" rx="5" ry="5" x="0" y="0" width="205" height="8"></rect>
-      <svg data-testid="lang-progress" width="6.17981968730939%">
+      <svg data-testid="lang-progress" width="6.086809600824904%">
         <rect
             height="8"
             fill="#3572A5"
@@ -258,11 +258,11 @@
   </g><g transform="translate(0, 280)">
     <g class="stagger" style="animation-delay: 1500ms">
       <text data-testid="lang-name" x="2" y="15" class="lang-name">C</text>
-      <text x="215" y="34" class="lang-name">5.88%</text>
+      <text x="215" y="34" class="lang-name">5.79%</text>
       
     <svg width="205" x="0" y="25">
       <rect data-testid="progress-background" class="progress-background" rx="5" ry="5" x="0" y="0" width="205" height="8"></rect>
-      <svg data-testid="lang-progress" width="5.875561219369758%">
+      <svg data-testid="lang-progress" width="5.787130409927095%">
         <rect
             height="8"
             fill="#555555"
@@ -277,11 +277,11 @@
   </g><g transform="translate(0, 320)">
     <g class="stagger" style="animation-delay: 1650ms">
       <text data-testid="lang-name" x="2" y="15" class="lang-name">HTML</text>
-      <text x="215" y="34" class="lang-name">3.43%</text>
+      <text x="215" y="34" class="lang-name">3.38%</text>
       
     <svg width="205" x="0" y="25">
       <rect data-testid="progress-background" class="progress-background" rx="5" ry="5" x="0" y="0" width="205" height="8"></rect>
-      <svg data-testid="lang-progress" width="3.4306884804148328%">
+      <svg data-testid="lang-progress" width="3.3790545091324695%">
         <rect
             height="8"
             fill="#e34c26"
@@ -296,11 +296,11 @@
   </g><g transform="translate(0, 360)">
     <g class="stagger" style="animation-delay: 1800ms">
       <text data-testid="lang-name" x="2" y="15" class="lang-name">Perl</text>
-      <text x="215" y="34" class="lang-name">2.71%</text>
+      <text x="215" y="34" class="lang-name">2.67%</text>
       
     <svg width="205" x="0" y="25">
       <rect data-testid="progress-background" class="progress-background" rx="5" ry="5" x="0" y="0" width="205" height="8"></rect>
-      <svg data-testid="lang-progress" width="2.709118043834598%">
+      <svg data-testid="lang-progress" width="2.6683441513420414%">
         <rect
             height="8"
             fill="#0298c3"
